@@ -1,0 +1,12 @@
+# FirstJoinTeleport - config.yml
+# The location new players are teleported to on their very first join.
+# Use /fjt set while standing at the desired spot, or edit manually and run /fjt reload.
+
+spawn:
+  world: world
+  x: 0.0
+  y: 64.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+

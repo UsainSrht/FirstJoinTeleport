@@ -1,0 +1,21 @@
+name: FirstJoinTeleport
+version: '${project.version}'
+main: me.usainsrht.firstJoinTeleport.FirstJoinTeleport
+api-version: '1.13'
+description: Teleports players to a configured location on their very first join.
+authors: [ UsainSrht ]
+load: POSTWORLD
+folia-supported: true
+
+commands:
+  fjt:
+    description: FirstJoinTeleport main command.
+    usage: /<command> <set|reload>
+    permission: firstjointeleport.admin
+    aliases: [ firstjointeleport ]
+
+permissions:
+  firstjointeleport.admin:
+    description: Allows use of all FirstJoinTeleport commands.
+    default: op
+
